@@ -26,11 +26,28 @@ The observed sequence was:
 
 **Evidence: Session ID Samples**
 
+![evd0](../evidence/02597C79-A0A9-4952-85D5-9E51DD451CCF.png)
 
-![evd1](./evidence/w1.png)
+---
+![evd1](../evidence/96E0D8D9-F727-435A-8059-C25280EF9D68_1_201_a.jpeg)
 
+---
+![evd2](../evidence/40E8CF40-1694-4350-9C59-E74882013634_1_201_a.jpeg)
 
+---
 
+![evd4](../evidence/D9593949-7405-425B-BC47-C272F153032D_1_201_a.jpeg)
+
+---
+![evd6](../evidence/89A31384-9878-44BE-9756-3F5030E36558_1_201_a.jpeg)
+
+---
+![evd8](../evidence/091D1A74-BCA7-43B2-9ED1-FE0173BBF4E1_1_201_a.jpeg)
+
+---
+![evd10](../evidence/98622F9D-93F9-492A-9B17-4549D45922D7_1_201_a.jpeg)
+
+---
 ### 2. Pattern Analysis
 
 The collected values showed the following pattern:
