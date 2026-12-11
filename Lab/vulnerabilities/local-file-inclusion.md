@@ -26,11 +26,11 @@ The application successfully displayed the content of File 1.
 
 **Evidence: Baseline Response**
 
-![Baseline Response](./evidence/F1.png)
+![Baseline Response](../evidence/F1.png)
 
 ---
 
-![Baseline Response](./evidence/F2.png)
+![Baseline Response](../evidence/F2.png)
 
 ### 2. Initial Directory Traversal Attempt
 
@@ -47,7 +47,7 @@ This indicated that the application was processing the supplied file path and ex
 **Evidence: Failed Traversal Attempt**
 
 
-![Baseline Response](./evidence/F3.png)
+![Baseline Response](../evidence/F3.png)
 
 ### 3. Successful Local File Inclusion Testing
 
