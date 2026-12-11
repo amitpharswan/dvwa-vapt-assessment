@@ -27,10 +27,10 @@ The application executed a ping operation and reported four packets received wit
 
 **Evidence: Baseline Ping Response**
 
-![Baseline Ping01](./evidence/C1.png)
+![Baseline Ping01](../evidence/C1.png)
 
 ---
-![Baseline Ping02](./evidence/C2.png)
+![Baseline Ping02](../evidence/C2.png)
 
 ---
 ### 2. OS Command Injection Testing
@@ -51,10 +51,10 @@ This indicated that the additional operating-system command was executed success
 
 **Evidence: Command Injection Result**
 
-![CliInj01](./evidence/C3.png)
+![CliInj01](../evidence/C3.png)
 
 ---
-![Cliinj02](./evidence/C4.png)
+![Cliinj02](../evidence/C4.png)
 
 ---
 ### 3. Burp Suite Verification
@@ -66,7 +66,7 @@ The request and corresponding response were reviewed to verify the injected inpu
 **Evidence: Burp Suite Repeater**
 
 
-![BrpStEvd1](./evidence/C5.png)
+![BrpStEvd1](../evidence/C5.png)
 
 ## Result
 
