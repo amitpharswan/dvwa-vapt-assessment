@@ -35,10 +35,10 @@ This established the normal application response before vulnerability testing.
 
 **Evidence: Baseline Response**
 
-![Baseline Response](./evidence/R1.png)
+![Baseline Response](../evidence/R1.png)
 
 ---
-![Baseline Response](./evidence/R5.png)
+![Baseline Response](../evidence/R5.png)
 
 
 ### 2. Reflected XSS Testing
@@ -55,7 +55,7 @@ The browser displayed a JavaScript alert containing `XSS`, confirming execution 
 ![Baseline Response](./evidence/R2.png)
 
 ---
-![Baseline Response](./evidence/R3.png)
+![Baseline Response](../evidence/R3.png)
 
 ---
 
@@ -71,7 +71,7 @@ This demonstrated that user-controlled input was reflected into the HTML respons
 
 **Evidence: Burp Suite Response**
 
-![Baseline Response](./evidence/R6.png)
+![Baseline Response](../evidence/R6.png)
 
 ---
 ## Result
