@@ -32,10 +32,10 @@ No visible anti-CSRF token was identified in the captured request.
 
 **Evidence: Normal Password-Change Request**
 
-![Normal CSRF Request](./evidence/cs1.png)
+![Normal CSRF Request](../evidence/cs1.png)
 
 ---
-![Normal CSRF Request](./evidence/cs2.png)
+![Normal CSRF Request](../evidence/cs2.png)
 
 
 ### 2. Cross-Site Request Forgery Testing
@@ -60,19 +60,19 @@ Password Changed.
 
 **Evidence: CSRF Proof of Concept**
 
-![Normal CSRF Request](./evidence/cs3.png)
+![Normal CSRF Request](../evidence/cs3.png)
 
 ---
 
-![Normal CSRF Request](./evidence/cs4.png)
+![Normal CSRF Request](../evidence/cs4.png)
 
 ---
 
-![Normal CSRF Request](./evidence/cs5.png)
+![Normal CSRF Request](../evidence/cs5.png)
 
-![Normal CSRF Request](./evidence/cs6.png)
+![Normal CSRF Request](../evidence/cs6.png)
 
-![Normal CSRF Request](./evidence/cs7.png)
+![Normal CSRF Request](../evidence/cs7.png)
 
 ### 3. Burp Suite Verification
 
