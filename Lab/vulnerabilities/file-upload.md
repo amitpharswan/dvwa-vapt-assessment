@@ -54,13 +54,13 @@ The application returned:
 
 This confirmed that the application accepted and stored the plain-text file.
 
-![Burp Upload Request](./evidence/Up1.png)
+![Burp Upload Request](../evidence/Up1.png)
 
 ---
-![Burp Upload Request](./evidence/up2.png)
+![Burp Upload Request](../evidence/up2.png)
 
 ---
-![Burp Upload Request](./evidence/up3.png)
+![Burp Upload Request](../evidence/up3.png)
 
 ---
 
@@ -80,7 +80,7 @@ This demonstrated that the uploaded file was accessible through the application'
 **Evidence: Uploaded File Accessibility**
 
 ---
-![Burp Upload Request](./evidence/up4.png)
+![Burp Upload Request](../evidence/up4.png)
 
 
 ## Result
