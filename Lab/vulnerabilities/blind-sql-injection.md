@@ -31,10 +31,10 @@ True-condition input:
 
 The response remained `User ID exists in the database.`
 
-![e1](./evidence/Bsql01.png)
+![e1](../evidence/Bsql01.png)
 
 ---
-![e2](./evidence/Bsql03.png)
+![e2](../evidence/Bsql03.png)
 
 ---
 False-condition input:
@@ -50,7 +50,7 @@ Both true and false Boolean conditions were reproduced and verified using Burp S
 An earlier malformed request returned HTTP 400 and was not used as successful evidence the corrected request produced the expected false-condition response.
 
 
-![e3](./evidence/Bsql02.png)
+![e3](../evidence/Bsql02.png)
 
 ---
 
@@ -59,7 +59,7 @@ An earlier malformed request returned HTTP 400 and was not used as successful ev
 
 The application response differed according to whether the supplied Boolean condition was true or false.
 
-![e4](./evidence/Bsql04.png)
+![e4](../evidence/Bsql04.png)
 
 ---
 ## Remediation
