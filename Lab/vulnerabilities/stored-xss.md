@@ -22,10 +22,10 @@ A normal guestbook entry was submitted to observe the application's standard beh
 
 **Evidence: Normal Guestbook Entry**
 
-![Evd01](./evidence/SXSS.png)
+![Evd01](../evidence/SXSS.png)
 
 ---
-![Evd02](./evidence/s1.png)
+![Evd02](../evidence/s1.png)
 
 ---
 
@@ -41,10 +41,10 @@ The following JavaScript payload was submitted through the guestbook message fie
 The browser displayed a JavaScript alert containing `Stored XSS`, indicating that the submitted script was executed.
 
 **Evidence: Stored XSS Alert**
-![Script](./evidence/s2.png)
+![Script](../evidence/s2.png)
 
 ---
-![Alert](./evidence/s3.png)
+![Alert](../evidence/s3.png)
 
 ### 3. Persistence Verification
 
