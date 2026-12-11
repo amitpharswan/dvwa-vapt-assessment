@@ -30,15 +30,15 @@ Selecting French changed the displayed page language, confirming that the applic
 
 
 
-![Eng Language](./evidence/D1.png)
+![Eng Language](../evidence/D1.png)
 
 **Evidence: French Language Selection**
 
-![French Language](./evidence/D2.png)
+![French Language](../evidence/D2.png)
 
 ---
 
-![French Language](./evidence/D4.png)
+![French Language](../evidence/D4.png)
 
 
 ---
@@ -54,11 +54,11 @@ The browser displayed a JavaScript alert containing `DOM-XSS`, confirming succes
 
 **Evidence: DOM XSS Alert**
 
-![French Language](./evidence/D5.png)
+![French Language](../evidence/D5.png)
 
 ---
 
-![French Language](./evidence/D6.png)
+![French Language](../evidence/D6.png)
 
 ---
 
@@ -79,7 +79,7 @@ if (document.location.href.indexOf("default=") >= 0) {
 
 The source reads URL-controlled data through `document.location.href`, extracts the parameter value, and inserts it into the page using `document.write()`.
 
-![French Language](./evidence/D7.png)
+![French Language](../evidence/D7.png)
 
 ---
 **Source-to-Sink Analysis:**
