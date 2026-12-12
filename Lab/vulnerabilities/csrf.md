@@ -37,7 +37,10 @@ No visible anti-CSRF token was identified in the captured request.
 ---
 ![Normal CSRF Request](../evidence/cs2.png)
 
+---
+![Normal CSRF Request](../evidence/cs3.png)
 
+---
 ### 2. Cross-Site Request Forgery Testing
 
 A locally hosted HTML proof-of-concept form was used to submit a cross-site password-change request while the tester had an authenticated DVWA session.
@@ -60,19 +63,14 @@ Password Changed.
 
 **Evidence: CSRF Proof of Concept**
 
-![Normal CSRF Request](../evidence/cs3.png)
-
----
-
-![Normal CSRF Request](../evidence/cs4.png)
-
----
 
 ![Normal CSRF Request](../evidence/cs5.png)
 
+---
 ![Normal CSRF Request](../evidence/cs6.png)
 
-![Normal CSRF Request](../evidence/cs7.png)
+---
+![Burp Cross-Site Request](../evidence/CsrfSucess.png)
 
 ### 3. Burp Suite Verification
 
@@ -82,8 +80,9 @@ The request included the password-change parameters and the `Sec-Fetch-Site: cro
 
 **Evidence: Burp Suite Cross-Site Request**
 
-![Burp Cross-Site Request](./evidence/csrf-burp-cross-site-request.png)
+![Burp Cross-Site Request](../evidence/BurpSuiteCrossSiteRequest.png)
 
+---
 ### 4. Password Change Verification
 
 After the request was submitted:
@@ -92,8 +91,10 @@ After the request was submitted:
 2. The tester successfully authenticated using the newly configured password.
 3. The original test account password was subsequently restored to `admin`.
 
-This confirmed that the password change persisted.
+---
+![Burp Cross-Site Request](../evidence/PsswdChgVerification.png)
 
+---
 ## Result
 
 
