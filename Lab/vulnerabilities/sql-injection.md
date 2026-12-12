@@ -61,9 +61,9 @@ The Repeater response returned the same five user records, confirming the observ
 
 **Evidence: Burp Suite Repeater**
 
-![BurpSuiteEvd](../evidence/brpstEvd.png)
+![BurpSuiteEvd](../evidence/BurpSuiteEvd.png)
 
-
+---
 ## Result
 
 The supplied input altered the SQL query behaviour and caused the application to return multiple user records beyond the intended single-record response.
