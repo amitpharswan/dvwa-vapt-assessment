@@ -35,7 +35,7 @@ This established the baseline response for an unsuccessful authentication attemp
 
 **Evidence: Invalid Login Response**
 
-![Invalid Login](../evidence/bruteforce-invalid-login.png)
+![Invalid Login](../evidence/InvalidLogin.png)
 
 ### 2. HTTP Request Inspection
 
@@ -47,7 +47,7 @@ This exposed credentials within the request URL.
 
 **Evidence: Burp Suite Failed Request**
 
-![Burp Failed Request](../evidence/bruteforce-burp-failed-request.png)
+![Burp Failed Request](../evidence/FailedRequest.png)
 
 ### 3. Repeated Failed Authentication Attempts
 
@@ -59,7 +59,7 @@ No visible account lockout, CAPTCHA challenge, or progressive delay was observed
 
 **Evidence: Repeated Failed Attempts**
 
-![Repeated Failures](../evidence/bruteforce-repeated-failures.png)
+![Repeated Failures](../evidence/bruteforce.png)
 
 ### 4. Valid Authentication Verification
 
@@ -69,7 +69,7 @@ This confirmed that the application continued to accept valid credentials follow
 
 **Evidence: Successful Local Authentication**
 
-![Valid Login](../evidence/bruteforce-valid-login.png)
+![Valid Login](../evidence/ValidLogin.png)
 
 ## Result
 
