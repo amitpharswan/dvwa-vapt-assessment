@@ -32,24 +32,12 @@ The application successfully displayed the content of File 1.
 
 ![Baseline Response](../evidence/F2.png)
 
-### 2. Initial Directory Traversal Attempt
-
-An initial traversal attempt used:
-
-```text
-../../../../etc/hostname
-```
-
-The attempt failed and generated a PHP warning that disclosed internal filesystem path information.
-
-This indicated that the application was processing the supplied file path and exposing internal implementation details.
-
-**Evidence: Failed Traversal Attempt**
-
-
+---
 ![Baseline Response](../evidence/F3.png)
 
-### 3. Successful Local File Inclusion Testing
+
+
+### 2. Successful Local File Inclusion Testing
 
 The following URL was tested in the local DVWA environment:
 
@@ -67,15 +55,9 @@ This confirmed that the application accessed a local file outside its intended a
 
 **Evidence: Successful File Inclusion**
 
-![Successful LFI](../evidence/file-inclusion-successful.png)
+![Successful LFI](../evidence/brpFli.png)
 
-### 4. Burp Suite Verification
 
-The successful request and corresponding response were reproduced and inspected using Burp Suite Repeater.
-
-**Evidence: Burp Suite Repeater**
-
-![Burp Repeater](../evidence/file-inclusion-burp.png)
 
 ## Result
 
