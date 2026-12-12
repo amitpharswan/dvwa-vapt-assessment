@@ -72,6 +72,8 @@ Password Changed.
 ---
 ![Burp Cross-Site Request](../evidence/CsrfSucess.png)
 
+---
+
 ### 3. Burp Suite Verification
 
 The cross-site HTTP request and corresponding response were inspected using Burp Suite.
@@ -80,10 +82,7 @@ The request included the password-change parameters and the `Sec-Fetch-Site: cro
 
 **Evidence: Burp Suite Cross-Site Request**
 
-![BurpRq](../evidence/bsCrossSiteRq.png)
-![BurpRq](./evidence/bsCrossSiteRq.png)
-![BurpRq](/evidence/bsCrossSiteRq.png)
-![Burp Cross-Site Request](../evidence/bsCrossSiteRq.png)
+![Burp Cross-Site Request](../evidence/bsReq.png)
 
 ---
 ### 4. Password Change Verification
