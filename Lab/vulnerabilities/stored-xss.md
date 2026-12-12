@@ -54,9 +54,8 @@ The JavaScript alert appeared again when the stored guestbook content was render
 
 This demonstrated that the payload persisted in the application's stored guestbook content.
 
-**Evidence: Persistent Guestbook Entry**
-
-![Persistent Entry](../evidence/stored-xss-persistent-entry.png)
+---
+![Persistent Entry](../evidence/PersistentEntry.png)
 
 ### 4. Burp Suite Verification
 
@@ -66,7 +65,7 @@ The response contained the submitted script within the guestbook comments.
 
 **Evidence: Burp Suite Request and Response**
 
-![Burp Request Response](../evidence/stored-xss-burp-request-response.png)
+![Burp Request Response](../evidence/BurpRequestResponse.png)
 
 ## Result
 
