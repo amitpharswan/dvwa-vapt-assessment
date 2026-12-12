@@ -80,7 +80,10 @@ The request included the password-change parameters and the `Sec-Fetch-Site: cro
 
 **Evidence: Burp Suite Cross-Site Request**
 
-![Burp Cross-Site Request](../evidence/BurpSuiteCrossSiteRequest.png)
+![BurpRq](../evidence/bsCrossSiteRq.png)
+![BurpRq](./evidence/bsCrossSiteRq.png)
+![BurpRq](/evidence/bsCrossSiteRq.png)
+![Burp Cross-Site Request](../evidence/bsCrossSiteRq.png)
 
 ---
 ### 4. Password Change Verification
